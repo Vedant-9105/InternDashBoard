@@ -1,0 +1,150 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.login-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.login-container h1 {
+  margin-bottom: 20px;
+  color: #2c3e50;
+  text-align: center;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
+
+.signup-text {
+  margin-top: 20px;
+  text-align: center;
+  color: #7f8c8d;
+}
+
+.signup-text a {
+  color: #3498db;
+  text-decoration: none;
+}
+
+/* Dashboard Styles */
+.dashboard-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.profile-section, .donations-section, .rewards-section {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.referral-code p {
+  font-size: 24px;
+  font-weight: bold;
+  color: #3498db;
+  background: #f8f9fa;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.donation-amount {
+  font-size: 32px;
+  font-weight: bold;
+  color: #27ae60;
+  text-align: center;
+  margin: 20px 0;
+}
+
+#add-donation {
+  background-color: #27ae60;
+  max-width: 200px;
+  margin: 0 auto;
+}
+
+#add-donation:hover {
+  background-color: #219653;
+}
+
+.rewards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.reward-item {
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  text-align: center;
+  background: #f8f9fa;
+}
+
+.reward-item.unlocked {
+  border-color: #27ae60;
+  background: rgba(39, 174, 96, 0.1);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+#logout-btn {
+  background-color: #e74c3c;
+  max-width: 100px;
+}
+
+#logout-btn:hover {
+  background-color: #c0392b;
+}
